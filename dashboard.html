@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>لوحة التحكم</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Tahoma;
+    background:#eef2f1;
+}
+
+/* الشريط العلوي */
+.header{
+    background:#1f5c3f;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* الشعار */
+.logo{
+    width:80px;
+    margin-top:10px;
+}
+
+/* الحاوية */
+.container{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:20px;
+    padding:30px;
+}
+
+/* المربعات */
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+/* زر */
+button{
+    background:#1f5c3f;
+    color:white;
+    padding:10px;
+    border:none;
+    width:100%;
+    border-radius:8px;
+    margin-top:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <h2>نظام سجل المعاملات الإلكتروني</h2>
+    <p>مركز التنمية الاجتماعية بحائل</p>
+
+    <!-- الشعار (يجي تلقائي من الرابط) -->
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/OOjs_UI_icon_home.svg/1024px-OOjs_UI_icon_home.svg.png">
+</div>
+
+<div class="container">
+
+        <h3>إضافة معاملة</h3>
+        <button onclick="location.href='index.html'">دخول</button>
+    </div>
+
+    <div class="card">
+        <div class="container">
+
+    <div class="card">
+        <h3>إضافة معاملة</h3>
+        <button onclick="location.href='index.html'">دخول</button>
+    </div>
+
+    <div class="card">
+        <h3>عرض المعاملات</h3>
+        <button onclick="location.href='dashboard.html'">دخول</button>
+    </div>
+
+    <div class="card">
+        <h3>بحث</h3>
+        <button onclick="location.href='search.html'">دخول</button>
+    </div>
+
+    <div class="card">
+        <h3>التقارير</h3>
+        <button onclick="location.href='reports.html'">دخول</button>
+    </div>
+
+</div>
+
+</body>
+</html>
